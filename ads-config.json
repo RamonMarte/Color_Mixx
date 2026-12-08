@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adsEnabled": true,
+  "bannerEnabled": true,
+  "interstitialEnabled": true,
+  "rewardedShuffleEnabled": true,
+  "rewardedCapacityEnabled": true
+}
